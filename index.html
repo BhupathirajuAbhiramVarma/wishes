@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cinematic-bars"><span></span><span></span></div>
+
+<audio id="bgAudio" loop>
+    <source src="song.mp3" type="audio/mp3">
+    Your browser does not support the audio element.
+</audio>
+
+<!-- Audio toggle control (click to play/pause) -->
+<button id="audioToggle" class="audio-btn" aria-pressed="false" aria-label="Play music">▶</button>
+
+<div class="sparkle-overlay">
+    <span class="sparkle sparkle-1"></span>
+    <span class="sparkle sparkle-2"></span>
+    <span class="sparkle sparkle-3"></span>
+    <span class="sparkle sparkle-4"></span>
+    <span class="sparkle sparkle-5"></span>
+    <span class="sparkle sparkle-6"></span>
+    <span class="sparkle sparkle-7"></span>
+    <span class="sparkle sparkle-8"></span>
+    <span class="sparkle sparkle-9"></span>
+    <span class="sparkle sparkle-10"></span>
+</div>
+
+<div class="lock-overlay" id="lockOverlay">
+    <div class="lock-card">
+        <h2>Enter your details</h2>
+        <p>Unlock the message with the secret login.</p>
+        <input id="usernameInput" type="text" placeholder="Username" autocomplete="off">
+        <input id="passwordInput" type="password" placeholder="Password" autocomplete="off">
+        <button id="unlockBtn" type="button">Unlock</button>
+        <p class="lock-error" id="lockError"></p>
+    </div>
+</div>
+
+<div class="container">
+
+    <h1 class="title">
+        <span class="cake-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <g fill="currentColor">
+                    <rect x="8" y="34" width="48" height="18" rx="4" />
+                    <rect x="12" y="26" width="40" height="8" rx="3" />
+                    <rect x="20" y="18" width="24" height="8" rx="3" />
+                </g>
+                <g fill="#ffdb8b">
+                    <rect x="30" y="8" width="4" height="12" rx="2" />
+                </g>
+            </svg>
+        </span>
+        Happy Birthday
+        <span class="cake-icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <g fill="currentColor">
+                    <rect x="8" y="34" width="48" height="18" rx="4" />
+                    <rect x="12" y="26" width="40" height="8" rx="3" />
+                    <rect x="20" y="18" width="24" height="8" rx="3" />
+                </g>
+                <g fill="#ffdb8b">
+                    <rect x="30" y="8" width="4" height="12" rx="2" />
+                </g>
+            </svg>
+        </span>
+    </h1>
+
+    <div class="slide active theme-rose" data-cover="Open this memory">
+        <img src="photo1.jpeg">
+        <div class="slide-copy">
+            <span class="slide-icon">✨</span>
+            <p>Today is yours, and I’m grateful to celebrate the way you light up my world.</p>
+        </div>
+    </div>
+
+    <div class="slide theme-ocean" data-cover="Tap to reveal">
+        <img src="photo2.jpeg">
+        <div class="slide-copy">
+            <span class="slide-icon">💖</span>
+            <p>Your smile makes every moment feel warm, bright, and a little more magical.</p>
+        </div>
+    </div>
+
+    <div class="slide theme-sunrise" data-cover="See the surprise">
+        <img src="photo3.jpeg">
+        <div class="slide-copy">
+            <span class="slide-icon">🌸</span>
+            <p>I wish you endless joy, sweet surprises, and the kind of happiness that stays.</p>
+        </div>
+    </div>
+
+    <div class="slide theme-emerald" data-cover="Reveal this one">
+        <img src="photo4.jpeg">
+        <div class="slide-copy">
+            <span class="slide-icon">💙</span>
+            <p>Every moment with you is a beautiful story, and I’m so glad to share it with you.</p>
+        </div>
+    </div>
+
+    <div class="slide cake-slide theme-sunrise" data-cover="Open the cake">
+        <div class="cake-scene">
+            <div class="cake-card">
+                <div class="cake">
+                    <div class="cake-plate"></div>
+                    <div class="cake-body">
+                        <div class="cake-layer cake-layer-top"></div>
+                        <div class="cake-layer cake-layer-middle"></div>
+                        <div class="cake-layer cake-layer-bottom"></div>
+                        <div class="cake-drip"></div>
+                        <div class="cake-sprinkles">
+                            <span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="cake-berry berry-one"></div>
+                        <div class="cake-berry berry-two"></div>
+                        <div class="cake-berry berry-three"></div>
+                    </div>
+                    <div class="candle">
+                        <span class="flame"></span>
+                    </div>
+                    <div class="candle candle-two">
+                        <span class="flame flame-small"></span>
+                    </div>
+                    <div class="candle candle-three">
+                        <span class="flame flame-small"></span>
+                    </div>
+                </div>
+                <p class="cake-caption">A little sparkle for someone so special.</p>
+            </div>
+
+            <div class="interest-panel">
+                <div class="subslide-view">
+                    <div class="subslide active">
+                        <h3>Her kind heart</h3>
+                        <p>Your kindness is the softest place I come to when the world feels loud. Every gentle thing you do makes life feel warmer and more beautiful.</p>
+                    </div>
+                    <div class="subslide">
+                        <h3>Her bright smile</h3>
+                        <p>Your smile lights up the room like a sunrise, and it makes everything feel hopeful. When you smile, I feel at home.</p>
+                    </div>
+                    <div class="subslide">
+                        <h3>Her calm grace</h3>
+                        <p>You carry serenity with you, turning simple moments into peaceful memories. Your presence feels like a quiet embrace.</p>
+                    </div>
+                    <div class="subslide">
+                        <h3>Her beautiful soul</h3>
+                        <p>Your soul is full of love, laughter, and sweetness. I admire how you care, how you dream, and how you make every day feel special.</p>
+                    </div>
+                </div>
+                <div class="subslide-nav">
+                    <button class="sub-nav prev" type="button">Previous</button>
+                    <span class="subslide-counter">1 / 4</span>
+                    <button class="sub-nav next" type="button">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide gift-slide theme-ocean" data-cover="Open the gift">
+        <div class="photo-grid">
+            <img src="photo1.jpeg" alt="Photo 1">
+            <img src="photo2.jpeg" alt="Photo 2">
+            <img src="photo3.jpeg" alt="Photo 3">
+            <img src="photo4.jpeg" alt="Photo 4">
+        </div>
+        <div class="slide-copy">
+            <span class="slide-icon">🎁</span>
+            <p>Once upon a time, I found myself smiling at the thought of you. I realized my gift isn’t just this page, it’s the way your laughter brightens my day, the way your kindness feels like home, and the quiet moments where I’m grateful to have you by my side.</p>
+            <p>This story is for you: a small surprise filled with all the love I carry, written softly for your heart and wrapped in every memory we share.</p>
+        </div>
+    </div>
+
+    <div class="slide final theme-rose" data-cover="A final wish">
+        <h2>✨ An Extra Special Surprise ✨</h2>
+        <p>
+            I made this little slideshow because you mean more to me than words can say.
+            I hope this tiny surprise shows how treasured you are and how much I care.
+        </p>
+        <p>
+            May your birthday bring unexpected joy, bright laughter, and all the love you deserve.
+        </p>
+        <h3>💖 Happy Birthday — you are everything 💖</h3>
+    </div>
+
+    <div class="slide-controls">
+        <button class="nav-btn prev" type="button">← Previous</button>
+        <div class="dots"></div>
+        <button class="nav-btn next" type="button">Next →</button>
+    </div>
+
+</div>
+
+    <div class="celebration-overlay" id="celebrationOverlay"></div>
+    <div class="paper-fire-overlay" id="paperFireOverlay"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
